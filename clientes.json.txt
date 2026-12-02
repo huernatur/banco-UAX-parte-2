@@ -1,0 +1,22 @@
+[
+    {
+        "nombre": "ricardo",
+        "apellido": "garcia",
+        "pin": "84930",
+        "cuentas": []
+    },
+    {
+        "nombre": "ricardo",
+        "apellido": "garcia",
+        "pin": "67",
+        "cuentas": [
+            {
+                "numero_cuenta": "6700",
+                "saldo": 45000.0,
+                "moneda": "EUR",
+                "tipo": "ahorro",
+                "tipo_interes": 4.0
+            }
+        ]
+    }
+]
